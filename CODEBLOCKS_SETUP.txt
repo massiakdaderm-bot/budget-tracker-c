@@ -1,0 +1,14 @@
+CODE::BLOCKS SETUP
+
+1. File > New > Project > Console application > C.
+2. Add these three .c files to the project:
+   main.c, budget.c, fileio.c
+3. Header files budget.h and fileio.h should be in the same project folder.
+   Add them to the project too if you want them visible in the project tree.
+4. Project > Build options > Compiler settings > Other options:
+   -std=c11 -Wall -Wextra -Wpedantic
+5. Do NOT add -mwindows. This is a Console Application.
+6. Build > Rebuild, then Run.
+
+This version has an interactive menu. Do not enter command-line arguments.
+The program creates budget.csv and budget.cfg in its working directory.
